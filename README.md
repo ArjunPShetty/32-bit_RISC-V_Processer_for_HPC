@@ -21,7 +21,6 @@
 17. [Performance Metrics](#performance-metrics)
 18. [Project Status, Contribution, Licensing, and Acknowledgments](#project-status-contribution-licensing-and-acknowledgments)
 19. [Conclusion](#conclusion)
-
 ---
 
 ## Project Title and Overview
